@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Groen & Zo</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Voordelen: twee versies, CSS laat er één zien -->
+    <p class="benefits mobile-only">Gratis verzending vanaf €50 · Achteraf betalen · 30 dagen bedenktijd<br>Vandaag besteld, morgen in huis</p>
+    <ul class="benefits benefits-list desktop-only">
+        <li>Gratis verzending vanaf €50</li>
+        <li>Achteraf betalen</li>
+        <li>30 dagen bedenktijd</li>
+        <li>Klanten geven ons een 4,8</li>
+        <li>Vandaag besteld, morgen in huis</li>
+    </ul>
+
+    <header class="header">
+        <a class="menu mobile-only" href="/menu" aria-label="Menu">
+            <svg width="20" height="14" viewBox="0 0 20 14" aria-hidden="true">
+                <path d="M0 1h20M0 7h20M0 13h20" />
+            </svg>
+        </a>
+        <a class="logo" href="./">Groen & Zo</a>
+        <input class="search desktop-only" type="search" placeholder="Zoek een plant..." aria-label="Zoek een plant">
+        <a class="desktop-only" href="/account">Account</a>
+        <a class="cart" href="/winkelmand"><span class="mobile-only">Mand</span><span class="desktop-only">Winkelmand</span> (2)</a>
+    </header>
+
+    <nav class="nav desktop-only" aria-label="Hoofdmenu">
+        <a href="/kamerplanten">Kamerplanten</a>
+        <a href="/buitenplanten">Buitenplanten</a>
+        <a href="/potten">Potten</a>
+        <a href="/plantenvoeding">Plantenvoeding</a>
+        <a href="/accessoires">Accessoires</a>
+        <a href="/cadeaus">Cadeaus</a>
+        <a class="sale" href="/sale">Sale</a>
+        <a href="/blog">Blog</a>
+        <a href="/over-ons">Over ons</a>
+        <a href="/contact">Contact</a>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div>
+                <p class="hero-label">
+                    <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true">
+                        <path d="M5 0C5.4 3.6 6.4 4.6 10 5 6.4 5.4 5.4 6.4 5 10 4.6 6.4 3.6 5.4 0 5 3.6 4.6 4.6 3.6 5 0Z" />
+                    </svg>
+                    Kerst bij Groen & Zo
+                </p>
+                <h1>
+                    <span>De online plantenwinkel voor je</span>
+                    kamerplanten <br class="mobile-only">& potten
+                </h1>
+                <p class="intro">Meer dan 500 soorten planten, persoonlijk advies van onze plantenexperts en gratis verzending vanaf €50.</p>
+                <div class="buttons">
+                    <a class="button" href="#bestsellers">Bekijk bestsellers</a>
+                    <a class="text-link" href="/aanbiedingen">Bekijk aanbiedingen</a>
+                </div>
+            </div>
+
+            <!-- De hele kaart is één link -->
+            <a class="promo" href="/potten">
+                <div class="promo-bar">
+                    <span class="discount">−20%</span>
+                    <span class="promo-text"><small>Kerstactie</small>op alle potten!</span>
+                    <span class="arrow" aria-hidden="true">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M5 12h14M13 6l6 6-6 6" />
+                        </svg>
+                    </span>
+                </div>
+                <img src="images/kerst-vetplant.jpg" alt="Vetplant in een terracotta pot met een rode kerststrik">
+            </a>
+        </section>
+
+        <section class="bestsellers" id="bestsellers">
+            <h2>Onze bestsellers</h2>
+            <div class="cards">
+                <article class="card">
+                    <img src="images/monstera.jpg" alt="Monstera in een terracotta pot">
+                    <div class="card-body">
+                        <div>
+                            <h3>Monstera</h3>
+                            <p>Vanaf € 24,95</p>
+                        </div>
+                        <a href="/monstera">Kies maat</a>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="images/ficus-lyrata.jpg" alt="Ficus Lyrata in een witte pot">
+                    <div class="card-body">
+                        <div>
+                            <h3>Ficus Lyrata</h3>
+                            <p>Vanaf € 24,95</p>
+                        </div>
+                        <a href="/ficus-lyrata">Kies maat</a>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="images/pilea.jpg" alt="Pilea in een terracotta pot">
+                    <div class="card-body">
+                        <div>
+                            <h3>Pilea</h3>
+                            <p>Vanaf € 22,95</p>
+                        </div>
+                        <a href="/pilea">Kies maat</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
